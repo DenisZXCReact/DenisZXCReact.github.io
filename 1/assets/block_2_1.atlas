@@ -1,43 +1,55 @@
 block_2_1.webp
-size:4014,1220
-filter:Linear,Linear
-Слой 2
-bounds:2910,443,775,1050
-offsets:2,2,779,1054
-rotate:90
-вертолет снаружи
-bounds:1049,138,1030,1080
-offsets:2,2,1034,1084
-голова
-bounds:3768,183,258,244
-offsets:2,2,262,248
-rotate:90
-кисти рук
-bounds:511,22,263,114
-offsets:2,2,267,118
-плечи
-bounds:3254,193,512,248
-предплечья
-bounds:2,32,507,104
-offsets:2,2,511,108
-рот злой открыт
-bounds:776,2,60,35
-offsets:2,2,64,39
-rotate:90
-рот злойзакрыт
-bounds:776,64,72,32
-offsets:2,2,76,36
-rotate:90
-руль
-bounds:2081,16,249,188
-offsets:2,2,253,192
-слекло вертолета
-bounds:2081,206,1012,827
-offsets:2,2,1016,831
-rotate:90
-тело
-bounds:2910,30,342,411
-offsets:2,2,346,415
-фон вертолет внутри
-bounds:2,138,1045,1080
-offsets:2,2,1049,1084
+	size: 2048, 2048
+	filter: Linear, Linear
+backpack_L
+	bounds: 1450, 1495, 263, 551
+backpack_R
+	bounds: 1450, 988, 249, 505
+backpack_bottom
+	bounds: 821, 213, 70, 298
+	rotate: 90
+boot_L
+	bounds: 1715, 1408, 211, 243
+	rotate: 90
+boot_R
+	bounds: 1701, 1182, 212, 224
+eye_L
+	bounds: 1915, 1345, 61, 32
+	rotate: 90
+eye_R
+	bounds: 2007, 1878, 67, 26
+	rotate: 90
+eye_closed_L
+	bounds: 1701, 1148, 64, 32
+eye_closed_R
+	bounds: 1960, 1556, 63, 34
+	rotate: 90
+eyebrow_L
+	bounds: 2007, 1947, 99, 39
+	rotate: 90
+eyebrow_R
+	bounds: 1450, 948, 97, 38
+hair
+	bounds: 821, 285, 303, 311
+hand_L
+	bounds: 597, 761, 172, 716
+	rotate: 90
+hand_R
+	bounds: 597, 598, 161, 510
+	rotate: 90
+hat
+	bounds: 2, 26, 535, 616
+head
+	bounds: 539, 199, 280, 397
+lips
+	bounds: 1315, 885, 96, 48
+neck
+	bounds: 1715, 1621, 290, 425
+pants
+	bounds: 2, 644, 593, 1402
+shirt
+	bounds: 597, 935, 851, 1111
+veki_L
+	bounds: 539, 159, 69, 38
+veki_R
+	bounds: 1109, 721, 67, 38
